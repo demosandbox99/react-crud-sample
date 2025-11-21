@@ -10,6 +10,7 @@ const Add = ({ employees, setEmployees, setIsAdding }) => {
 
   const handleAdd = e => {
     e.preventDefault();
+    console.log(firstName, lastName, email, salary, date);
 
     if (!firstName || !lastName || !email || !salary || !date) {
       return Swal.fire({

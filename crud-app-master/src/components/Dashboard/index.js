@@ -16,6 +16,7 @@ const Dashboard = ({ setIsAuthenticated }) => {
 
   useEffect(() => {
     const data = JSON.parse(localStorage.getItem('employees_data'));
+    console.log('Loaded employees data:', data);
     if (data !== null && Object.keys(data).length !== 0) setEmployees(data);
   }, []);
 

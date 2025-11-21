@@ -4,7 +4,7 @@ const Table = ({ employees, handleEdit, handleDelete }) => {
   employees.forEach((employee, i) => {
     employee.id = i + 1;
   });
-
+  console.log('Rendering Table with employees:', employees);
   const formatter = new Intl.NumberFormat('en-US', {
     style: 'currency',
     currency: 'USD',

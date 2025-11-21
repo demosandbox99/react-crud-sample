@@ -10,7 +10,7 @@ const Login = ({ setIsAuthenticated }) => {
 
   const handleLogin = e => {
     e.preventDefault();
-
+    console.log('Attempting login with:', email, password);
     if (email === adminEmail && password === adminPassword) {
       Swal.fire({
         timer: 1500,

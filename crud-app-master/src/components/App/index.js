@@ -8,6 +8,7 @@ const App = () => {
 
   useEffect(() => {
     setIsAuthenticated(JSON.parse(localStorage.getItem('is_authenticated')));
+    console.log('Authentication status:', JSON.parse(localStorage.getItem('is_authenticated')));
   }, []);
 
   return (

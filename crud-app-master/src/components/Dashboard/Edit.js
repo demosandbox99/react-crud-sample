@@ -12,7 +12,7 @@ const Edit = ({ employees, selectedEmployee, setEmployees, setIsEditing }) => {
 
   const handleUpdate = e => {
     e.preventDefault();
-
+    console.log(firstName, lastName, email, salary, date);
     if (!firstName || !lastName || !email || !salary || !date) {
       return Swal.fire({
         icon: 'error',
